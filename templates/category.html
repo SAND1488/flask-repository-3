@@ -1,0 +1,7 @@
+<h1> Kategorylar ro'yxati</h1>
+
+{% for i in categories %}
+<a href="/maxsulot?image={{i.image}}"> {{ i.name }} </a>
+<hr>
+
+{% endfor %}
