@@ -1,0 +1,10 @@
+<h1>Buyurtma sahifasi</h1>
+<form method="post" action="{{ url_for('order') }}">
+  <label>Ismingiz:</label><br>
+  <input type="text" name="ism" required><br><br>
+
+  <label>nima kerak ?:</label><br>
+  <input type="text" name="manzil" required><br><br>
+
+  <button type="submit">Qidirish</button>
+</form>

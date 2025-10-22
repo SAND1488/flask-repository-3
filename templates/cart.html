@@ -1,0 +1,15 @@
+<h1>Savatdagi mahsulotlar</h1>
+{% if items %}
+  <ul>
+  {% for i in items %}
+    <li>
+      {{ i.name }}
+      <img src="{{ url_for('static', filename='rasmlar/' + i.image) }}" width="80">
+    </li>
+  {% endfor %}
+  </ul>
+  <a href="{{ url_for('order') }}"><button>Buyurtma berish</button></a>
+{% else %}
+  <p>Savat bosh</p>
+{% endif %}
+<a href="{{ url_for('categories') }}">⬅ Kategoriyalarga qaytish</a>

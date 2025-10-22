@@ -1,0 +1,11 @@
+<h1>Buyurtmalar tarixi</h1>
+
+{% if orders %}
+  <ul>
+    {% for o in orders %}
+      <li>{{ o.name }} - {{ o.date }}</li>
+    {% endfor %}
+  </ul>
+{% else %}
+  <p>Hozircha buyurtma yo‘q.</p>
+{% endif %}
